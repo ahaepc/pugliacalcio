@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-09T05:41:00Z",
+ "updated": "2026-11-23T10:46:44Z",
  "texts": {
   "Tid = LND:s standardtid; enskilda matcher flyttas ibland (t.ex. Bisceglie–Brindisi spelades 18:00).": {
    "it": "Orario = orario standard della LND; singole partite vengono talvolta spostate (es. Bisceglie–Brindisi si è giocata alle 18:00).",
@@ -125,10 +125,6 @@
    "it": "In base al 2025/26, non confermato separatamente per il 2026/27",
    "en": "Based on 2025/26, not separately confirmed for 2026/27"
   },
-  "Bekräftad 2026/27. Lokalmedia 3 nov 2026 rapporterar att kommunens comodato förlängts till säsongens slut (NotiziarioCalcio: 'ufficialmente prorogato'; Antenna Sud, PianetaBari, L'Edicola: kommunen 'sta ultimando il provvedimento'). Inget kommunalt beslut/delibera hittat per 9 nov – fortfarande ej verifierat officiellt.": {
-   "it": "Confermato per il 2026/27. I media locali (3 nov 2026) riportano che il comodato del Comune è stato prorogato fino a fine stagione (NotiziarioCalcio: 'ufficialmente prorogato'; Antenna Sud, PianetaBari, L'Edicola: il Comune 'sta ultimando il provvedimento'). Nessuna delibera comunale trovata al 9 nov: non ancora verificato ufficialmente.",
-   "en": "Confirmed for 2026/27. Local media (3 Nov 2026) report that the city's loan agreement (comodato) has been extended to the end of the season (NotiziarioCalcio: 'ufficialmente prorogato'; Antenna Sud, PianetaBari, L'Edicola: the city 'sta ultimando il provvedimento'). No council decision (delibera) found as of 9 Nov, so not yet officially verified."
-  },
   "Altamura kommun": {
    "it": "Comune di Altamura",
    "en": "City of Altamura"
@@ -196,6 +192,18 @@
   "4 764 efter ombyggnaden inför Medelhavsspelen (Antenna Sud, 19 aug 2026); Senza Colonne anger ca 4 700. it.wikipedia anger en äldre siffra (3 360).": {
    "it": "4.764 dopo la ristrutturazione per i Giochi del Mediterraneo (Antenna Sud, 19 ago 2026); Senza Colonne indica circa 4.700. it.wikipedia riporta un dato più vecchio (3.360).",
    "en": "4,764 after the rebuild for the Mediterranean Games (Antenna Sud, 19 Aug 2026); Senza Colonne gives about 4,700. it.wikipedia gives an older figure (3,360)."
+  },
+  "Bekräftad 2026/27. Lokalmedia rapporterar att kommunens comodato förlängts (NotiziarioCalcio och Antenna Sud 3 nov: till säsongens slut; Telebari 11 nov: till april 2027, för att avsluta Serie C-säsongen). Inget kommunalt beslut/delibera hittat per 23 nov – fortfarande ej verifierat officiellt.": {
+   "it": "Confermato 2026/27. I media locali riportano che il comodato comunale è stato prorogato (NotiziarioCalcio e Antenna Sud 3 nov: fino a fine stagione; Telebari 11 nov: fino ad aprile 2027, per concludere la stagione di Serie C). Nessuna delibera comunale trovata al 23 nov – non ancora verificato ufficialmente.",
+   "en": "Confirmed 2026/27. Local media report that the council's comodato (loan agreement) has been extended (NotiziarioCalcio and Antenna Sud 3 Nov: to the end of the season; Telebari 11 Nov: until April 2027, to finish the Serie C season). No council decision found as of 23 Nov – not yet officially verified."
+  },
+  "Lega Pro (via inter.it 9 nov 2026), StatoQuotidiano 9 nov, MondoPrimavera 10 nov, SalentoSport 22 nov": {
+   "it": "Lega Pro (via inter.it 9 nov 2026), StatoQuotidiano 9 nov, MondoPrimavera 10 nov, SalentoSport 22 nov",
+   "en": "Lega Pro (via inter.it 9 Nov 2026), StatoQuotidiano 9 Nov, MondoPrimavera 10 Nov, SalentoSport 22 Nov"
+  },
+  "Uppskjuten från lör 14 nov (landslagsuppehåll, Inter U23 hade spelare uttagna). Ny dag ons 25 nov kl 14:30 enligt Lega Pro. Arenan anges inte i källorna; Cerignolas ordinarie hemmaarena antas.": {
+   "it": "Rinviata da sab 14 nov (sosta per le nazionali, l'Inter U23 aveva giocatori convocati). Nuova data mer 25 nov alle 14:30 secondo la Lega Pro. Le fonti non indicano lo stadio; si presume lo stadio abituale del Cerignola.",
+   "en": "Postponed from Sat 14 Nov (international break, Inter U23 had players called up). New date Wed 25 Nov at 14:30 according to Lega Pro. The sources do not state the venue; Cerignola's usual home ground is assumed."
   }
  },
  "about": {
@@ -260,7 +268,7 @@
     "items": [
      [
       "Bari",
-      "Avtalet om San Nicola löpte ut i slutet av oktober. Lokalmedia rapporterar en förlängning till säsongens slut, men inget kommunalt beslut var publicerat vid senaste kontrollen."
+      "Avtalet om San Nicola löpte ut i november. Lokalmedia rapporterar en förlängning till säsongens slut (Telebari: till april 2027), men inget kommunalt beslut var publicerat vid senaste kontrollen."
      ],
      [
       "Arenor i Serie D",
@@ -359,7 +367,7 @@
     "items": [
      [
       "Bari",
-      "La convenzione per il San Nicola è scaduta a fine ottobre. I media locali riportano una proroga fino a fine stagione, ma all'ultimo controllo non era stata pubblicata alcuna delibera comunale."
+      "La convenzione per il San Nicola è scaduta a novembre. I media locali riportano una proroga fino a fine stagione (Telebari: fino ad aprile 2027), ma all'ultimo controllo non era stata pubblicata alcuna delibera comunale."
      ],
      [
       "Stadi di Serie D",
@@ -458,7 +466,7 @@
     "items": [
      [
       "Bari",
-      "The agreement for the San Nicola expired at the end of October. Local media report an extension to the end of the season, but no council decision had been published at the last check."
+      "The agreement for the San Nicola expired in November. Local media report an extension to the end of the season (Telebari: until April 2027), but no council decision had been published at the last check."
      ],
      [
       "Serie D grounds",
