@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-11-25_Audace-Cerignola",
-  "date": "2026-11-25",
-  "time": "14:30",
-  "home": "Audace Cerignola",
-  "away": "Inter U23",
-  "league": "Serie C",
-  "round": 14,
-  "status": "Bekräftad",
-  "stadium": "Stadio Domenico Monterisi",
-  "city": "Cerignola",
-  "km": 191.9,
-  "min": 137,
-  "note": "Uppskjuten från lör 14 nov (landslagsuppehåll, Inter U23 hade spelare uttagna). Ny dag ons 25 nov kl 14:30 enligt Lega Pro. Arenan anges inte i källorna; Cerignolas ordinarie hemmaarena antas.",
-  "source": "Lega Pro (via inter.it 9 nov 2026), StatoQuotidiano 9 nov, MondoPrimavera 10 nov, SalentoSport 22 nov"
- },
- {
   "id": "2026-11-27_Foggia",
   "date": "2026-11-27",
   "time": "20:30",
