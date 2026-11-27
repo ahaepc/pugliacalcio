@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T11:21:44Z",
+ "updated": "2026-11-27T11:24:17Z",
  "texts": {
   "Tid = LND:s standardtid; enskilda matcher flyttas ibland (t.ex. Bisceglie–Brindisi spelades 18:00).": {
    "it": "Orario = orario standard della LND; singole partite vengono talvolta spostate (es. Bisceglie–Brindisi si è giocata alle 18:00).",
@@ -24,14 +24,6 @@
   "Lega Pro kan flytta matcher av TV-/ordningsskäl.": {
    "it": "La Lega Pro può spostare le partite per motivi televisivi o di ordine pubblico.",
    "en": "Lega Pro may move matches for TV or public-order reasons."
-  },
-  "En annan källa (fichajes) anger 15:00 Lega Pro kan flytta matcher av TV-/ordningsskäl.": {
-   "it": "Un'altra fonte (fichajes) indica le 15:00. La Lega Pro può spostare le partite per motivi televisivi o di ordine pubblico.",
-   "en": "Another source (fichajes) gives 15:00. Lega Pro may move matches for TV or public-order reasons."
-  },
-  "TMW:s tidslista skriver 'Bari–Scafatese' – kalendern och Sky anger Bari–Savoia Lega Pro kan flytta matcher av TV-/ordningsskäl.": {
-   "it": "La lista orari di TMW riporta 'Bari–Scafatese'; il calendario e Sky indicano Bari–Savoia. La Lega Pro può spostare le partite per motivi televisivi o di ordine pubblico.",
-   "en": "TMW's kick-off list says 'Bari–Scafatese'; the fixture list and Sky give Bari–Savoia. Lega Pro may move matches for TV or public-order reasons."
   },
   "Fredag 18 dec kl 20:45 (DAZN). Ligan kan i undantagsfall flytta matcher (TV/ordning).": {
    "it": "Venerdì 18 dic ore 20:45 (DAZN). In casi eccezionali la Lega può spostare le partite (TV/ordine pubblico).",
@@ -196,6 +188,14 @@
   "Bekräftad 2026/27. Lokalmedia rapporterar att kommunens comodato förlängts (NotiziarioCalcio och Antenna Sud 3 nov: till säsongens slut; Telebari 11 nov: till april 2027, för att avsluta Serie C-säsongen). Inget kommunalt beslut/delibera om comodato hittat per 27 nov – fortfarande ej verifierat officiellt. Kommunstyrelsen förklarade 25 nov Vaughn/Stadio&Co:s ombyggnadsprojekt för San Nicola av allmänt intresse (Calcio e Finanza, Borderline24, PianetaBari); det är inget slutligt godkännande och källorna nämner ingen påverkan på årets matcher.": {
    "it": "Confermato 2026/27. I media locali riportano che il comodato comunale è stato prorogato (NotiziarioCalcio e Antenna Sud 3 nov: fino a fine stagione; Telebari 11 nov: fino ad aprile 2027, per concludere la stagione di Serie C). Nessuna delibera comunale sul comodato trovata al 27 nov – non ancora verificato ufficialmente. Il 25 nov la giunta comunale ha dichiarato di pubblico interesse il progetto di riqualificazione del San Nicola di Vaughn/Stadio&Co (Calcio e Finanza, Borderline24, PianetaBari); non è un'approvazione definitiva e le fonti non indicano conseguenze sulle partite di questa stagione.",
    "en": "Confirmed 2026/27. Local media report that the council's comodato (loan agreement) has been extended (NotiziarioCalcio and Antenna Sud 3 Nov: to the end of the season; Telebari 11 Nov: until April 2027, to finish the Serie C season). No council decision on the comodato found as of 27 Nov – not yet officially verified. On 25 Nov the city executive declared Vaughn/Stadio&Co's redevelopment project for the San Nicola to be in the public interest (Calcio e Finanza, Borderline24, PianetaBari); this is not final approval and the sources mention no effect on this season's matches."
+  },
+  "Lega Pro CU 19/DIV (via TMW 18 sep 2026), PianetaBari 27 nov 2026": {
+   "it": "Lega Pro CU 19/DIV (via TMW, 18 set 2026), PianetaBari 27 nov 2026",
+   "en": "Lega Pro CU 19/DIV (via TMW, 18 Sep 2026), PianetaBari 27 Nov 2026"
+  },
+  "Lega Pro CU 19/DIV (via TMW 18 sep 2026), PianetaBari 27 nov 2026, fichajes (12:30)": {
+   "it": "Lega Pro CU 19/DIV (via TMW, 18 set 2026), PianetaBari 27 nov 2026, fichajes (12:30)",
+   "en": "Lega Pro CU 19/DIV (via TMW, 18 Sep 2026), PianetaBari 27 Nov 2026, fichajes (12:30)"
   }
  },
  "about": {
