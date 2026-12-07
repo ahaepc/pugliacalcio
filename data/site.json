@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:39:43Z",
+ "updated": "2026-12-07T05:44:39Z",
  "texts": {
   "Tid = LND:s standardtid; enskilda matcher flyttas ibland (t.ex. Bisceglie–Brindisi spelades 18:00).": {
    "it": "Orario = orario standard della LND; singole partite vengono talvolta spostate (es. Bisceglie–Brindisi si è giocata alle 18:00).",
@@ -32,10 +32,6 @@
   "Lördag 12 dec kl 18:00 (DAZN). Ligan kan i undantagsfall flytta matcher (TV/ordning).": {
    "it": "Sabato 12 dic ore 18:00 (DAZN). In casi eccezionali la Lega può spostare le partite (TV/ordine pubblico).",
    "en": "Saturday 12 Dec, 18:00 (DAZN). In exceptional cases the league can move matches (TV/public order)."
-  },
-  "Måndag 30 nov kl 18:30 (DAZN). Ligan kan i undantagsfall flytta matcher (TV/ordning).": {
-   "it": "Lunedì 30 nov ore 18:30 (DAZN). In casi eccezionali la Lega può spostare le partite (TV/ordine pubblico).",
-   "en": "Monday 30 Nov, 18:30 (DAZN). In exceptional cases the league can move matches (TV/public order)."
   },
   "Omgångens helg: 15–16 maj. Exakt dag/tid sätts av Lega Serie A några veckor före.": {
    "it": "Weekend della giornata: 15–16 mag. Giorno e orario esatti vengono fissati dalla Lega Serie A qualche settimana prima.",
@@ -188,14 +184,6 @@
   "Bekräftad 2026/27. Lokalmedia rapporterar att kommunens comodato förlängts (NotiziarioCalcio och Antenna Sud 3 nov: till säsongens slut; Telebari 11 nov: till april 2027, för att avsluta Serie C-säsongen). Inget kommunalt beslut/delibera om comodato hittat per 27 nov – fortfarande ej verifierat officiellt. Kommunstyrelsen förklarade 25 nov Vaughn/Stadio&Co:s ombyggnadsprojekt för San Nicola av allmänt intresse (Calcio e Finanza, Borderline24, PianetaBari); det är inget slutligt godkännande och källorna nämner ingen påverkan på årets matcher.": {
    "it": "Confermato 2026/27. I media locali riportano che il comodato comunale è stato prorogato (NotiziarioCalcio e Antenna Sud 3 nov: fino a fine stagione; Telebari 11 nov: fino ad aprile 2027, per concludere la stagione di Serie C). Nessuna delibera comunale sul comodato trovata al 27 nov – non ancora verificato ufficialmente. Il 25 nov la giunta comunale ha dichiarato di pubblico interesse il progetto di riqualificazione del San Nicola di Vaughn/Stadio&Co (Calcio e Finanza, Borderline24, PianetaBari); non è un'approvazione definitiva e le fonti non indicano conseguenze sulle partite di questa stagione.",
    "en": "Confirmed 2026/27. Local media report that the council's comodato (loan agreement) has been extended (NotiziarioCalcio and Antenna Sud 3 Nov: to the end of the season; Telebari 11 Nov: until April 2027, to finish the Serie C season). No council decision on the comodato found as of 27 Nov – not yet officially verified. On 25 Nov the city executive declared Vaughn/Stadio&Co's redevelopment project for the San Nicola to be in the public interest (Calcio e Finanza, Borderline24, PianetaBari); this is not final approval and the sources mention no effect on this season's matches."
-  },
-  "LND kalender 10 aug 2026 (Antenna Sud, statoquotidiano, notiziariocalcio, bisceglieviva); TV-sändning: FIGC 28 nov, SerieD.it, Corriere dello Sport 27 nov": {
-   "it": "Calendario LND del 10 ago 2026 (Antenna Sud, statoquotidiano, notiziariocalcio, bisceglieviva); diretta TV: FIGC 28 nov, SerieD.it, Corriere dello Sport 27 nov",
-   "en": "LND fixture list of 10 Aug 2026 (Antenna Sud, statoquotidiano, notiziariocalcio, bisceglieviva); TV broadcast: FIGC 28 Nov, SerieD.it, Corriere dello Sport 27 Nov"
-  },
-  "Sänds direkt på Vivo Azzurro TV sön 6 dec kl 14:30 (FIGC 28 nov, SerieD.it och Corriere dello Sport 27 nov). Tiden är LND:s standardtid och kan ändras.": {
-   "it": "In diretta su Vivo Azzurro TV domenica 6 dic alle 14:30 (FIGC 28 nov, SerieD.it e Corriere dello Sport 27 nov). L'orario è quello standard della LND e può cambiare.",
-   "en": "Shown live on Vivo Azzurro TV on Sunday 6 Dec at 14:30 (FIGC 28 Nov, SerieD.it and Corriere dello Sport 27 Nov). The time is the LND standard kick-off and may change."
   }
  },
  "about": {
